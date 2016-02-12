@@ -1,3 +1,7 @@
+create dynamic contents like tab navigate, slide show, contents scrolling, ...
+* css-based implementations in preparation for JavaScript errors.
+* multiple display for elements group by one function.
+
 # Options
 |Property|Value|Default|Purpose|
 |---|---|---|---|
