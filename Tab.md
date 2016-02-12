@@ -1,5 +1,4 @@
-# Tab
-## Options
+# Options
 |Property|Value|Default|Purpose|
 |---|---|---|---|
 |tab|selector|.tab-i|
@@ -10,10 +9,10 @@
 |text-page|text||
 |text-next|text||
 |touch-all|Boolean||using the tab wrapper to responsible target for touch.
-## HTML Side
+# HTML Side
     <tag data-tab="selector for entries">
 
-## Script Side
+# Script Side
 
     <script>
     js(selector).tab({
