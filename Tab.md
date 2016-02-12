@@ -4,8 +4,8 @@
 
 ## Script Side
 
-<script>
-js(selector).tab({
-'tab': 'selector for entries'
-});
-</script>
+    <script>
+    js(selector).tab({
+        'tab': 'selector for entries'
+    });
+    </script>
