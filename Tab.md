@@ -1,6 +1,6 @@
 # Tab
 ## HTML Side
-`<tag data-tab="selector for entries">`
+    <tag data-tab="selector for entries">
 
 ## Script Side
 
